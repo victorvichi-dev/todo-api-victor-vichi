@@ -49,7 +49,7 @@ API de gestão de tarefas feita com Node.js, Express e MySQL, no padrão MVC.
 
 ![Quadro no fim do Sprint 1](docs/sprint1-fim.png)
 
-**Placar do `npm run conferir`:** Sprint 1: 14 de 14 · Bônus: 3 de 5
+**Placar do `npm run conferir`:** Sprint 1: 14 de 14 · Bônus: 2 de 5
 
 ## Sprint 2 — Categorias e relacionamento
 
@@ -61,10 +61,10 @@ API de gestão de tarefas feita com Node.js, Express e MySQL, no padrão MVC.
 
 ![Quadro no fim do Sprint 2](docs/sprint2-fim.png)
 
-**Placar do `npm run conferir`:** Sprint 1: _(preencher)_ de 14 · Sprint 2: _(preencher)_ de 8 · Bônus: _(preencher)_ de 5
+**Placar do `npm run conferir`:** Sprint 1: 14 de 14 · Sprint 2: 8 de 8 · Bônus: 5 de 5
 
 ## Reflexão final
 
-- **O que aprendi:** _(preencher)_
-- **O que foi mais difícil:** _(preencher)_
-- **O que eu faria diferente:** _(preencher)_
+- **O que aprendi:** A estruturar uma API REST no padrão MVC com Node.js, Express e MySQL, relacionando tabelas com chave estrangeira (FOREIGN KEY), usando LEFT JOIN para trazer dados relacionados e tratando erros do banco no middleware para retornar os status HTTP corretos 
+- **O que foi mais difícil:** Entender a ordem dos middlewares e como capturar os erros certos no tratarErros.js antes do 500 para devolver 400 ou 409 em vez de erro interno do servidor
+- **O que eu faria diferente:** Teria testado as rotas e validado o script SQL logo após cada etapa pequena, em vez de deixar para conferir tudo de uma vez
